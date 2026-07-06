@@ -1,0 +1,11 @@
+city,country,latitude,longitude,timezone,time,temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,pressure_msl,weather_code,condition
+London,United Kingdom,51.50853,-0.12574,Europe/London,2026-07-06T09:45,22.9,22.4,52,11.9,1019.2,0,Clear sky
+New York,United States,40.71427,-74.00597,America/New_York,2026-07-06T04:45,19.8,20.6,96,18.4,1016.5,3,Overcast
+Tokyo,Japan,35.6895,139.69171,Asia/Tokyo,2026-07-06T17:45,20.7,23.7,90,2.4,1013.7,53,Moderate drizzle
+Sydney,Australia,-33.86785,151.20732,Australia/Sydney,2026-07-06T18:45,14.0,11.7,78,15.8,1034.0,51,Light drizzle
+Dubai,UAE,25.07725,55.30927,Asia/Dubai,2026-07-06T12:45,41.1,40.2,20,26.4,998.2,0,Clear sky
+Paris,France,48.85341,2.3488,Europe/Paris,2026-07-06T10:45,24.2,25.3,52,3.9,1022.3,3,Overcast
+Mumbai,India,19.07283,72.88261,Asia/Kolkata,2026-07-06T14:15,27.2,30.7,88,22.0,999.4,61,Slight rain
+Cape Town,South Africa,-33.92584,18.42322,Africa/Johannesburg,2026-07-06T10:45,15.2,16.6,97,1.0,1023.1,1,Mainly clear
+São Paulo,Brazil,-23.5475,-46.63611,America/Sao_Paulo,2026-07-06T05:45,12.4,12.2,98,5.1,1020.9,3,Overcast
+Toronto,Canada,43.70643,-79.39864,America/Toronto,2026-07-06T04:45,16.9,15.6,67,10.5,1016.6,3,Overcast

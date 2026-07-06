@@ -1,0 +1,11 @@
+City,Country,Temp(°C),Feels Like(°C),Humidity(%),Wind(km/h),Pressure(hPa),Condition
+London,United Kingdom,22.9,22.4,52,11.9,1019.2,Clear sky
+New York,United States,19.8,20.6,96,18.4,1016.5,Overcast
+Tokyo,Japan,20.7,23.7,90,2.4,1013.7,Moderate drizzle
+Sydney,Australia,14.0,11.7,78,15.8,1034.0,Light drizzle
+Dubai,UAE,41.1,40.2,20,26.4,998.2,Clear sky
+Paris,France,24.2,25.3,52,3.9,1022.3,Overcast
+Mumbai,India,27.2,30.7,88,22.0,999.4,Slight rain
+Cape Town,South Africa,15.2,16.6,97,1.0,1023.1,Mainly clear
+São Paulo,Brazil,12.4,12.2,98,5.1,1020.9,Overcast
+Toronto,Canada,16.9,15.6,67,10.5,1016.6,Overcast
